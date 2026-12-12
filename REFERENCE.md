@@ -117,7 +117,7 @@ Installs Rust. Works on Apple Silicon and Intel Macs (builds from source on Inte
 
 | Prerequisite | Purpose |
 |:---|:---|
-| **Rust** (1.77+) | Compiler (build) |
+| **Rust** (1.85+, see `rust-version` in Cargo.toml) | Compiler (build) |
 | **GNU Stow** | *Optional* — only needed when `global.engine: stow` is set |
 
 **Install Rust:**
@@ -192,9 +192,12 @@ andre
 
 | Flag | Description |
 |:---|:---|
-| `--conf`, `--config <path>` | Path to YAML config (default: auto-discovery) |
+| `-c`, `--config <path>` | Path to YAML config (default: auto-discovery) |
 | `--yolo` | Headless mode: auto-stow all packages without interaction |
-| `--help` | Show usage information |
+| `--onboard` | Setup wizard: open the config screen to create a new config file (requires `--config`) |
+| `--debug` | Enable debug logging to file |
+| `--log-file <path>` | Path for the debug log file (default: `{config_dir}/andre.log`) |
+| `-h`, `--help` | Show usage information |
 
 <a name="main-menu"></a>
 ## 🗺️ Main Menu
@@ -322,91 +325,7 @@ All global shortcuts (`v`/`d`/`n`/`a`/`t`/`o`/`Ctrl+C`) work from **any screen**
 <a name="testing"></a>
 ## 🧪 Testing
 
-Tests are organized across two crates and five tiers.
-
-### Quick Start
-
-```bash
-cargo test --all                        # all tests
-cargo test -p andre-core             # core library only
-cargo test -p andre                  # TUI binary only
-cargo clippy --all-targets --all-features -- -D warnings
-cargo fmt --all -- --check
-```
-
-### Test Structure
-
-```
-andre/
-├── andre-core/               # Core library tests
-│   ├── src/                     # Unit tests (in each module)
-│   └── tests/
-│       ├── e2e.rs               # E2E: --yolo binary with fixtures
-│       ├── integration.rs       # Integration: real stow + temp dirs
-│       └── helpers.rs           # TestEnv helper for E2E
-│
-├── andre/                    # TUI binary tests
-│   ├── src/                     # Unit tests (e.g., execute.rs)
-│   └── tests/
-│       ├── interaction.rs       # Keyboard dispatch through components
-│       ├── render.rs            # Terminal rendering snapshots
-│       ├── config_discovery.rs  # Config file search paths
-│       ├── config_persistence.rs# Save/load/edit round-trips
-│       ├── status_cache.rs      # Cache behavior after stow operations
-│       ├── tui_e2e.rs           # Full TUI flow with tokio runtime
-│       └── helpers.rs           # Shared test utilities
-│
-└── tests/                       # Non-code test assets
-    ├── e2e/                     # 14 fixture scenarios
-    └── manual/                  # Manual testing playground
-```
-
-### Testing Tiers
-
-#### Unit Tests — `andre-core/src/`
-Test individual functions in isolation.
-
-| Module | What's tested |
-|--------|---------------|
-| `config.rs` | Load, save, defaults, groups, validation |
-| `stow.rs` | Argument building, status checks, symlink unlinking |
-| `adopt.rs` | Adoption planning, execution, target listing |
-| `state.rs` | Theme cycling, action strings, state defaults |
-| `packages.rs` | Package discovery, filtering, preview |
-| `path.rs` | Path resolution (absolute, relative, `~`, `$ENV`) |
-
-#### Integration Tests — `andre-core/tests/integration.rs`
-Tests core library functions with real `stow` binary and temp dirs.
-
-#### Interaction Tests — `andre/tests/interaction.rs`
-Simulates keyboard input through the component stack. No terminal required.
-
-#### TUI E2E Tests — `andre/tests/tui_e2e.rs`
-Full end-to-end flow with tokio runtime and real `stow` execution.
-
-#### E2E Tests — `andre-core/tests/e2e.rs`
-Runs `andre --yolo` binary against fixture scenarios.
-
-### E2E Fixtures
-
-Located at `tests/e2e/<NN>-<name>/`. Each contains `andre.yml`, optionally `packages/` and `target/` dirs.
-
-| # | Scenario | What it Verifies |
-|---|----------|------------------|
-| 01 | basic-stow | Basic symlink creation |
-| 02 | multi-package-one-group | Group-level batch stow |
-| 03 | multi-group-config | Cross-group stow |
-| 04 | nested-directories | Directory structure preservation |
-| 05 | hidden-dotfiles | Dotfile handling |
-| 06 | executables | Permission preservation |
-| 07 | ignore-patterns | File exclusion |
-| 08 | defer-existing-target | Conflict: defer behavior |
-| 09 | override-existing-target | Conflict: override behavior |
-| 10 | adopt-existing-files | File migration into package |
-| 11 | no-folding | Individual symlinks |
-| 12 | restow | Restow cycle |
-| 13 | dotfiles | Dotfile prefix stripping |
-| 14 | config-relative-paths | Path resolution from config dir |
+Run `make test` (lint + all test tiers; see the `Makefile` for tiers and one-off targets).
 
 ### Manual Test Setup
 
@@ -438,33 +357,7 @@ Cycle through themes with `t`:
 <a name="contributing"></a>
 ## 🤝 Contributing
 
-### Development Workflow
-
-1. Check `todo.txt` for the current open work items
-2. Follow the conventions in `AGENTS.md`
-3. Write tests for new functionality
-4. Ensure clippy and fmt pass before submitting
-5. Add a `CHANGELOG.md` entry under `Unreleased` and remove the finished item from `todo.txt`
-
-### Building
-
-```bash
-make build        # release build
-make test         # lint + all tests
-make coverage     # code coverage report
-```
-
-### Testing
-
-```bash
-cargo test --all
-cargo clippy --all-targets --all-features -- -D warnings
-cargo fmt --all -- --check
-make coverage-check    # coverage thresholds (requires cargo-llvm-cov)
-```
-
-CI runs on Linux (`make ci`). Coverage thresholds are enforced locally via
-`make coverage-check`: **andre-core ≥ 90%**, **andre ≥ 38%**.
+Follow `AGENTS.md`. Write tests for new functionality, make sure `make test` passes, and add a `CHANGELOG.md` entry under `Unreleased`.
 
 ### Commit Style
 
