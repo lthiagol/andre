@@ -13,6 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: CHANGELOG entry present
+        if: github.event_name == 'pull_request'
+        run: scripts/check-changelog.sh origin/${{ github.base_ref }}
 
       - uses: dtolnay/rust-toolchain@stable
         with:
@@ -41,3 +47,11 @@ jobs:
 
       - name: make coverage-check
         run: make coverage-check
+
+  msrv:
+    name: MSRV build (rust-version in Cargo.toml)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.85
+      - run: cargo check --workspace --all-targets --all-features --locked

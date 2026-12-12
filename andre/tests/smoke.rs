@@ -106,6 +106,8 @@ fn andre_unknown_flag_exits_nonzero() {
 // `catch_unwind` here covers the panic case (assertion failure inside the
 // override) — it does NOT serialize against other parallel tests.
 
+// saves + restores PATH around catch_unwind (hermetic rule 2)
+#[allow(clippy::disallowed_methods)]
 #[test]
 fn doctor_exits_zero_when_stow_missing() {
     // Find the directory containing the host's `stow` binary (if any), then

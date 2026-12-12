@@ -16,11 +16,25 @@ endif
 check:
 	cargo check --all --all-features
 
+# Dependency policy: reasons in Cargo.toml, TUI-free andre-core, no banned or
+# vendored crates.
+.PHONY: deps-check
+deps-check:
+	python3 scripts/check-deps.py
+lint ci: deps-check
+
 fmt:
 	cargo fmt --all
 
 fmt-check:
 	cargo fmt --all -- --check
+
+# Agent-facing docs must not reference missing paths, make targets or test
+# binaries, and every test binary must sit in a test tier.
+.PHONY: docs-check
+docs-check:
+	python3 scripts/check-agent-docs.py
+lint ci: docs-check
 
 lint: fmt-check
 	cargo clippy --all-targets --all-features -- -D warnings

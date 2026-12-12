@@ -2,6 +2,8 @@
 name = 'andre-core'
 version = '1.0.0-rc1'
 edition = '2021'
+# MSRV: max rust-version in the locked graph (hashbrown/indexmap 1.85); CI job `msrv` checks it.
+rust-version = '1.85'
 
 [dependencies]
 serde = { workspace = true, features = ['derive'] }

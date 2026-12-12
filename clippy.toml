@@ -1,0 +1,8 @@
+# Process-global env mutation leaks across parallel tests (see AGENTS.md,
+# "Hermetic test rules"). Any call needs an explicit, reviewed
+# `#[allow(clippy::disallowed_methods)]` on the enclosing fn, and PATH/HOME
+# mutations must save + restore around `std::panic::catch_unwind`.
+disallowed-methods = [
+    { path = "std::env::set_var", reason = "process-global; wrap in catch_unwind + restore, then #[allow] (AGENTS.md hermetic rules)" },
+    { path = "std::env::remove_var", reason = "process-global; wrap in catch_unwind + restore, then #[allow] (AGENTS.md hermetic rules)" },
+]

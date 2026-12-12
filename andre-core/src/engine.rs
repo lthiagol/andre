@@ -564,6 +564,8 @@ mod tests {
         }
     }
 
+    // saves + restores PATH around catch_unwind (hermetic rule 2)
+    #[allow(clippy::disallowed_methods)]
     #[test]
     fn stow_engine_missing_binary_returns_clear_error() {
         let tmp = TempDir::new().unwrap();

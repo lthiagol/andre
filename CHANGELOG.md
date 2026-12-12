@@ -9,7 +9,12 @@ bumps and release dates are decided when `wip` promotes to `stable`.
 
 ## [Unreleased]
 
-_(nothing yet)_
+### Added
+- Mechanical checks for former AGENTS.md rules: `clippy.toml` bans `std::env::set_var`/`remove_var`, `make docs-check` and `make deps-check` (in `lint` and `ci`), a CHANGELOG-required PR step, an `msrv` CI job, and `.claude/settings.json` git permissions.
+
+### Changed
+- `rust-version = '1.85'` on both crates; AGENTS.md cut to judgment rules only.
+- REFERENCE.md: CLI table matches the parser (`-c`/`--config`, `--onboard`, `--debug`, `--log-file`; no `--conf`), MSRV corrected to 1.85, testing and contributing sections trimmed to pointers.
 
 ## [1.0.0-rc1] — 2026-10-30
 

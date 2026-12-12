@@ -656,6 +656,40 @@ fn test_settings_text_input_blocks_globals() {
     );
 }
 
+/// Config Editing Pattern: in Settings, the global toggle keys must edit the
+/// `PendingSettings` snapshot, never `ctx.core` directly (only `save_config`
+/// may apply them). Guards the `Transition::Handled` interception.
+#[test]
+fn test_settings_global_keys_edit_snapshot_not_core() {
+    for k in ['t', 'v', 'd', 'n', 'a', 'o'] {
+        let (mut app, _) = make_test_app();
+        push_component(&mut app, "Settings");
+        let before = (
+            app.ctx.core.theme,
+            app.ctx.core.verbosity,
+            app.ctx.core.dry_run,
+            app.ctx.core.no_folding,
+            app.ctx.core.adopt,
+            app.ctx.core.dotfiles,
+        );
+        app.component_dispatch(key_char(k));
+        let after = (
+            app.ctx.core.theme,
+            app.ctx.core.verbosity,
+            app.ctx.core.dry_run,
+            app.ctx.core.no_folding,
+            app.ctx.core.adopt,
+            app.ctx.core.dotfiles,
+        );
+        assert_eq!(before, after, "'{k}' in Settings must not mutate ctx.core");
+        assert!(
+            settings(&app).config_dirty,
+            "'{k}' in Settings should mark the pending snapshot dirty"
+        );
+        assert_eq!(app.component_stack.last().unwrap().id(), "Settings");
+    }
+}
+
 #[test]
 fn test_package_select_still_allows_global_v() {
     let (mut app, _) = make_two_group_app();

@@ -74,6 +74,8 @@ mod tests {
         assert_eq!(result, home_dir);
     }
 
+    // test-unique var name; no other test reads it
+    #[allow(clippy::disallowed_methods)]
     #[test]
     fn test_resolve_env_var() {
         std::env::set_var("TEST_HOME", "/test/home");
@@ -102,6 +104,8 @@ mod tests {
         assert_eq!(result, config_dir);
     }
 
+    // test-unique var name; no other test reads it
+    #[allow(clippy::disallowed_methods)]
     #[test]
     fn test_resolve_undefined_env_var() {
         std::env::remove_var("UNDEFINED_VAR_EXPLICITLY_FOR_TEST");

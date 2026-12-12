@@ -6,11 +6,19 @@ members = [
 ]
 
 [workspace.dependencies]
+# Config Serialize/Deserialize (andre-core)
 serde = { version = "1.0", features = ["derive"] }
+# andre.yml parse/emit; maintained fork (serde_yaml archived, serde_yml deprecated)
 serde_yaml_ng = "0.10"
+# dev: hermetic temp dirs in tests (both crates)
 tempfile = "3.10"
+# terminal raw mode + key/resize events (andre)
 crossterm = "0.27"
+# TUI framework: widgets, layout, render (andre); bump deliberately, not silently
 ratatui = "0.26"
+# async stow executor `AsyncExecutor` (andre)
 tokio = { version = "1.0", features = ["process", "rt-multi-thread", "time", "sync"] }
+# wide-char (CJK/emoji) display width for elision + layout (andre)
 unicode-width = "0.1"
+# relative symlink targets; std lacks Path::diff_paths (andre-core native engine)
 pathdiff = "0.2"
