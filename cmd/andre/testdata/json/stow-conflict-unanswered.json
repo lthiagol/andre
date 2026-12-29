@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "command": "stow",
+  "exit": 1,
+  "error": "resolve the conflicts in the TUI (andre), or answer them all with --conflicts=repo|mine|skip\nNothing was changed.",
+  "warnings": [],
+  "title": "Stow workbench",
+  "plan": "<plan>",
+  "ready": false,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "link",
+      "path": "<world>/homes/workbench/.config/nvim/lua/plugins/lsp.lua",
+      "package": "nvim",
+      "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/lua/plugins/lsp.lua",
+      "was": "missing",
+      "not_linked": []
+    },
+    {
+      "kind": "back_up",
+      "path": "<world>/homes/workbench/.gitconfig",
+      "package": "git",
+      "source": "<world>/homes/workbench/dotfiles/git/.gitconfig",
+      "was": "a real file",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [
+    {
+      "path": "<world>/homes/workbench/.config/ghostty/config",
+      "at": "<world>/homes/workbench/.config/ghostty/config",
+      "package": "ghostty",
+      "why": "a different file",
+      "secret": "",
+      "allowed": [
+        "repo",
+        "mine",
+        "skip"
+      ],
+      "answer": ""
+    }
+  ],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

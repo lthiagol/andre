@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "command": "log",
+  "exit": 0,
+  "warnings": [],
+  "entries": [
+    {
+      "id": "5c0ffee1",
+      "time": "2026-12-25T10:40:00Z",
+      "from": "command",
+      "do": "take-out",
+      "title": "Take out of nvim",
+      "summary": "in the trash",
+      "repo": "<world>/homes/workbench/dotfiles",
+      "partial": false,
+      "before": {
+        "profile": "",
+        "extras": []
+      },
+      "after": {
+        "profile": "",
+        "extras": []
+      },
+      "steps": [
+        {
+          "kind": "remove",
+          "package": "nvim",
+          "rel": ".config/nvim/init.lua",
+          "source": "",
+          "target": "<world>/homes/workbench/.config/nvim/init.lua",
+          "was_link": "",
+          "folder": false,
+          "inside": []
+        }
+      ],
+      "package": "nvim",
+      "to": "",
+      "lists": [],
+      "places": [],
+      "files": [
+        "<world>/homes/workbench/.config/nvim/init.lua"
+      ],
+      "had": [],
+      "joined": "",
+      "new_package": false,
+      "from_home": false,
+      "deleted": false,
+      "imported": [],
+      "rest": false,
+      "undoes": "",
+      "repo_before": "",
+      "how": "",
+      "found": [],
+      "profile_before": null,
+      "profile_after": null,
+      "saved": [],
+      "backup": "",
+      "trash": "<world>/homes/workbench/.local/state/andre/trash/<time>",
+      "commit": "",
+      "pulled": 0,
+      "pushed": 0
+    },
+    {
+      "id": "3f9a7d05",
+      "time": "2026-12-25T10:30:00Z",
+      "from": "tui",
+      "do": "rename",
+      "title": "Rename nvim to vim",
+      "summary": "nvim to vim",
+      "repo": "<world>/homes/workbench/dotfiles",
+      "partial": false,
+      "before": {
+        "profile": "",
+        "extras": []
+      },
+      "after": {
+        "profile": "",
+        "extras": []
+      },
+      "steps": [],
+      "package": "nvim",
+      "to": "vim",
+      "lists": [
+        "workbench"
+      ],
+      "places": [],
+      "files": [],
+      "had": [],
+      "joined": "",
+      "new_package": false,
+      "from_home": false,
+      "deleted": false,
+      "imported": [],
+      "rest": false,
+      "undoes": "",
+      "repo_before": "",
+      "how": "",
+      "found": [],
+      "profile_before": null,
+      "profile_after": null,
+      "saved": [],
+      "backup": "",
+      "trash": "",
+      "commit": "",
+      "pulled": 0,
+      "pushed": 0
+    },
+    {
+      "id": "3f9a1c22",
+      "time": "2026-12-25T10:04:00Z",
+      "from": "tui",
+      "do": "links",
+      "title": "Stow nvim",
+      "summary": "2 links, 1 backup",
+      "repo": "<world>/homes/workbench/dotfiles",
+      "partial": false,
+      "before": {
+        "profile": "",
+        "extras": []
+      },
+      "after": {
+        "profile": "workbench",
+        "extras": [
+          "laptop"
+        ]
+      },
+      "steps": [
+        {
+          "kind": "link",
+          "package": "nvim",
+          "rel": ".config/nvim/init.lua",
+          "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/init.lua",
+          "target": "<world>/homes/workbench/.config/nvim/init.lua",
+          "was_link": "",
+          "folder": false,
+          "inside": []
+        },
+        {
+          "kind": "back_up",
+          "package": "vim",
+          "rel": ".vimrc",
+          "source": "<world>/homes/workbench/dotfiles/vim/.vimrc",
+          "target": "<world>/homes/workbench/.vimrc",
+          "was_link": "",
+          "folder": false,
+          "inside": []
+        }
+      ],
+      "package": "",
+      "to": "",
+      "lists": [],
+      "places": [],
+      "files": [],
+      "had": [],
+      "joined": "",
+      "new_package": false,
+      "from_home": false,
+      "deleted": false,
+      "imported": [],
+      "rest": false,
+      "undoes": "",
+      "repo_before": "",
+      "how": "",
+      "found": [],
+      "profile_before": null,
+      "profile_after": null,
+      "saved": [
+        {
+          "path": "<world>/homes/workbench/.vimrc",
+          "copy": "<world>/homes/workbench/.local/state/andre/backup/<time>/vim/.vimrc"
+        }
+      ],
+      "backup": "<world>/homes/workbench/.local/state/andre/backup/<time>",
+      "trash": "",
+      "commit": "",
+      "pulled": 0,
+      "pushed": 0
+    },
+    {
+      "id": "81bb02de",
+      "time": "2026-12-25T09:51:00Z",
+      "from": "command",
+      "do": "sync",
+      "title": "Sync",
+      "summary": "1 commit sent, 2 received",
+      "repo": "<world>/homes/workbench/dotfiles",
+      "partial": false,
+      "before": {
+        "profile": "",
+        "extras": []
+      },
+      "after": {
+        "profile": "",
+        "extras": []
+      },
+      "steps": [],
+      "package": "",
+      "to": "",
+      "lists": [],
+      "places": [],
+      "files": [],
+      "had": [],
+      "joined": "",
+      "new_package": false,
+      "from_home": false,
+      "deleted": false,
+      "imported": [],
+      "rest": false,
+      "undoes": "",
+      "repo_before": "",
+      "how": "",
+      "found": [],
+      "profile_before": null,
+      "profile_after": null,
+      "saved": [],
+      "backup": "",
+      "trash": "",
+      "commit": "abc1234",
+      "pulled": 2,
+      "pushed": 1
+    }
+  ],
+  "unreadable": 0
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "command": "files",
+  "exit": 0,
+  "warnings": [],
+  "folder": "<world>/homes/workbench",
+  "files": [
+    {
+      "name": ".config",
+      "path": "<world>/homes/workbench/.config",
+      "kind": "folder",
+      "size": 0,
+      "package": "",
+      "state": "",
+      "junk": "",
+      "secret": ""
+    },
+    {
+      "name": ".ssh",
+      "path": "<world>/homes/workbench/.ssh",
+      "kind": "folder",
+      "size": 0,
+      "package": "",
+      "state": "",
+      "junk": "",
+      "secret": ""
+    },
+    {
+      "name": ".aerospace.toml",
+      "path": "<world>/homes/workbench/.aerospace.toml",
+      "kind": "link",
+      "size": 22,
+      "package": "aerospace",
+      "state": "linked",
+      "junk": "",
+      "secret": ""
+    },
+    {
+      "name": ".bashrc",
+      "path": "<world>/homes/workbench/.bashrc",
+      "kind": "link",
+      "size": 52,
+      "package": "bash",
+      "state": "linked",
+      "junk": "",
+      "secret": ""
+    },
+    {
+      "name": ".gitconfig",
+      "path": "<world>/homes/workbench/.gitconfig",
+      "kind": "link",
+      "size": 73,
+      "package": "git",
+      "state": "linked",
+      "junk": "",
+      "secret": ""
+    },
+    {
+      "name": ".inputrc",
+      "path": "<world>/homes/workbench/.inputrc",
+      "kind": "file",
+      "size": 30,
+      "package": "",
+      "state": "",
+      "junk": "",
+      "secret": ""
+    },
+    {
+      "name": ".profile",
+      "path": "<world>/homes/workbench/.profile",
+      "kind": "link",
+      "size": 32,
+      "package": "bash",
+      "state": "linked",
+      "junk": "",
+      "secret": ""
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "command": "move",
+  "exit": 0,
+  "warnings": [],
+  "title": "Move from git to bash",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "replace",
+      "path": "<world>/homes/workbench/.gitconfig",
+      "package": "bash",
+      "source": "<world>/homes/workbench/dotfiles/bash/.gitconfig",
+      "was": "a link to git/.gitconfig",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [],
+  "left": [],
+  "notes": [
+    "git has no files left: delete it when you do not need it"
+  ],
+  "saves": [],
+  "repo": [
+    ".gitconfig moves from git to bash"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

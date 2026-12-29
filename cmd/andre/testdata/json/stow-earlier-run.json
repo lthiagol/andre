@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "command": "stow",
+  "exit": 0,
+  "warnings": [
+    "some files could not go back to their place: they are in kept"
+  ],
+  "title": "Stow workbench",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "<world>/homes/workbench/.local/state/andre/backup/<time>",
+  "done": 0,
+  "skipped": 0,
+  "kept": [
+    "<world>/homes/workbench/.local/state/andre/backup/<time>/.config/leftover"
+  ]
+}

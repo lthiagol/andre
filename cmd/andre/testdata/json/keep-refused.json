@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "command": "keep",
+  "exit": 2,
+  "error": "~/.config/starship.toml: linked already",
+  "warnings": [],
+  "title": "",
+  "plan": "",
+  "ready": false,
+  "applied": false,
+  "steps": [],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

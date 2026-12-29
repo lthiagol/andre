@@ -1,0 +1,24 @@
+ ◆ A.N.D.R.E. v2.0.0                                       workbench · 1 to fix 
+   ◈ Machine    ▦ Packages    ◉ Profiles    ≡ Files                             
+╭─ PACKAGES 30 ───────── 4/30 ─╮╭─ package-03 ─────────────────────────────────╮
+│   ✓ package-00        base ┃ ││ Seven of the eight packages of this machine  │
+│   ✓ package-01        base ┃ ││ are linked. The last one has a real file     │
+│   ✓ package-02        base ┃ ││ where its link should be.                    │
+│ ▸ ✓ package-03        base ┃ ││                                              │
+│   ✓ package-04        base ┃ ││ ━━━━━━━━━━━━━━━━━╌╌╌  7 of 8 linked          │
+│   ✓ package-05        base ┃ ││                                              │
+│   ✓ package-06        base ┃ ││   ↓ Stow all      ◉ Change profile           │
+│   ✓ package-07        base ┃ ││   × Delete      ✎ Rename      ↧ Save         │
+│   ✓ package-08        base ┃ ││                                              │
+│   ✓ package-09        base ┃ ││                                              │
+│   ✓ package-10        base ┃ │╰──────────────────────────────────────────────╯
+│   ✓ package-11        base ┃ │╭─ REPO ───────────────────────────────────────╮
+│   ✓ package-12        base │ ││ ~/dotfiles                                   │
+│   ✓ package-13        base │ ││ main   ahead 1   behind 0                    │
+│   ✓ package-14        base │ ││                                              │
+│   ✓ package-15        base │ ││                                              │
+│   ✓ package-16        base │ ││                                              │
+│   ✓ package-17        base │ ││                                              │
+│   ✓ package-18        base │ ││                                              │
+╰──────────────────────────────╯╰──────────────────────────────────────────────╯
+ ↑↓ move   space mark   s stow   u unstow   n new   / filter   ? help   q quit  

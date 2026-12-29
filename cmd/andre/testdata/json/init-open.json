@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "command": "init",
+  "exit": 0,
+  "warnings": [],
+  "how": "opened",
+  "repo": "<world>/homes/workbench/old-dotfiles",
+  "config": "<world>/homes/workbench/.config/andre/config.yml",
+  "profile": "",
+  "packages": 3,
+  "profiles": [],
+  "added": [],
+  "uncovered": [],
+  "forgot": [],
+  "linked": [],
+  "leftover": [],
+  "clashing": []
+}

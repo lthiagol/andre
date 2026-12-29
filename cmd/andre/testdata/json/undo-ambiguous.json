@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "command": "undo",
+  "exit": 2,
+  "error": "2 changes start with \"3f9a\": 3f9a7d05 Rename nvim to vim, 3f9a1c22 Stow nvim; give more of the id",
+  "warnings": [],
+  "title": "",
+  "plan": "",
+  "ready": false,
+  "applied": false,
+  "steps": [],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

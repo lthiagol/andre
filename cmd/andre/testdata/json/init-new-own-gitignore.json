@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "command": "init",
+  "exit": 0,
+  "warnings": [],
+  "how": "opened",
+  "repo": "<world>/homes/workbench/dotfiles",
+  "config": "<world>/homes/workbench/.config/andre/config.yml",
+  "profile": "base",
+  "packages": 0,
+  "profiles": [
+    "base"
+  ],
+  "added": [
+    "andre.yml"
+  ],
+  "uncovered": [
+    ".env",
+    ".env.*",
+    "*.key",
+    "*.pem",
+    "**/.ssh/id_*",
+    "!**/.ssh/id_*.pub"
+  ],
+  "forgot": [],
+  "linked": [],
+  "leftover": [],
+  "clashing": []
+}

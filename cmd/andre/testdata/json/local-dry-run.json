@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "command": "local",
+  "exit": 0,
+  "warnings": [],
+  "title": "Local git on tower",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "link",
+      "path": "<world>/homes/workbench/.gitconfig.local",
+      "package": "git-tower",
+      "source": "<world>/homes/workbench/dotfiles/git-tower/.gitconfig.local",
+      "was": "",
+      "not_linked": []
+    }
+  ],
+  "conflicts": null,
+  "left": null,
+  "notes": [
+    "every machine with profile workbench gets git-tower"
+  ],
+  "saves": [],
+  "repo": [
+    "git/.gitconfig: the include of ~/.gitconfig.local goes at the end",
+    "a new package git-tower, with .gitconfig.local",
+    "andre.yml: git-tower is listed in profile workbench"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": [],
+  "package": "git",
+  "new_package": "git-tower",
+  "machine": "tower",
+  "file": "<world>/homes/workbench/dotfiles/git-tower/.gitconfig.local"
+}

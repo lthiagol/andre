@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "command": "keep",
+  "exit": 0,
+  "warnings": [],
+  "title": "Keep ~/.config/btop/btop.conf",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [],
+  "conflicts": [
+    {
+      "path": "<world>/homes/workbench/.config/btop/btop.conf",
+      "at": "<world>/homes/workbench/.config/btop/btop.conf",
+      "package": "btop",
+      "why": "a different file",
+      "secret": "",
+      "allowed": [
+        "repo",
+        "mine",
+        "skip"
+      ],
+      "answer": "mine"
+    }
+  ],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [
+    "with keep mine, ~/dotfiles/btop/.config/btop/btop.conf becomes your file, for every machine with btop; the version of the repo goes to the backup"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

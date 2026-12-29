@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "command": "status",
+  "exit": 1,
+  "warnings": [],
+  "set_up": true,
+  "in_sync": false,
+  "profile": "workbench",
+  "extras": [
+    "btop"
+  ],
+  "config": "<world>/homes/workbench/.config/andre/config.yml",
+  "repo": "<world>/homes/workbench/dotfiles",
+  "packages_dir": "<world>/homes/workbench/dotfiles/pkgs",
+  "packages": [
+    {
+      "name": "one",
+      "here": "workbench",
+      "in": [
+        "workbench"
+      ],
+      "state": "missing",
+      "linked": 0,
+      "files": 1
+    }
+  ],
+  "profiles": [
+    {
+      "name": "workbench",
+      "active": true,
+      "packages": [
+        "one"
+      ]
+    },
+    {
+      "name": "broken",
+      "active": false,
+      "packages": [],
+      "error": "profile \"broken\" includes \"nowhere\": no such included profile"
+    }
+  ],
+  "problems": [
+    {
+      "kind": "gone",
+      "package": "btop",
+      "path": "",
+      "text": "an extra here, but not in the repo"
+    },
+    {
+      "kind": "missing",
+      "package": "one",
+      "path": "<world>/homes/workbench/.onerc",
+      "text": "not linked"
+    }
+  ],
+  "git": {
+    "repo": true,
+    "branch": "main",
+    "upstream": "origin/main",
+    "ahead": 0,
+    "behind": 0,
+    "busy": "",
+    "changes": 2
+  }
+}

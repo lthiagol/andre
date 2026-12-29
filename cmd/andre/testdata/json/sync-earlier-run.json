@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "command": "sync",
+  "exit": 0,
+  "warnings": [
+    "some files could not go back to their place: they are in kept"
+  ],
+  "repo": "<world>/homes/workbench/dotfiles",
+  "branch": "main",
+  "message": "update from workbench",
+  "files": [],
+  "earlier_secrets": [],
+  "push": [],
+  "pull": [],
+  "no_remote": false,
+  "plan": "<plan>",
+  "synced": true,
+  "committed": "",
+  "committed_files": 0,
+  "pulled": 0,
+  "pushed": 0,
+  "changed_links": false,
+  "submodules": [],
+  "links_error": "",
+  "backup": "",
+  "earlier_backup": "<world>/homes/workbench/.local/state/andre/backup/<time>",
+  "kept": [
+    "<world>/homes/workbench/.local/state/andre/backup/<time>/.config/leftover"
+  ],
+  "resolve": [],
+  "links_known": true,
+  "in_sync": true
+}

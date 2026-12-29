@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "command": "sync",
+  "exit": 1,
+  "warnings": [],
+  "repo": "<world>/homes/workbench/dotfiles",
+  "branch": "main",
+  "message": "update from workbench",
+  "files": [],
+  "earlier_secrets": [],
+  "push": [],
+  "pull": [
+    {
+      "hash": "<hash>",
+      "subject": "from the server"
+    }
+  ],
+  "no_remote": false,
+  "plan": "<plan>",
+  "synced": true,
+  "committed": "",
+  "committed_files": 0,
+  "pulled": 1,
+  "pushed": 0,
+  "changed_links": true,
+  "submodules": [],
+  "links_error": "",
+  "backup": "",
+  "earlier_backup": "",
+  "kept": [],
+  "resolve": [],
+  "links_known": true,
+  "in_sync": false
+}

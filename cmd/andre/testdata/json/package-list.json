@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "command": "package list",
+  "exit": 0,
+  "warnings": [],
+  "packages": [
+    {
+      "name": "aerospace",
+      "here": "workbench",
+      "in": [
+        "workbench"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "bash",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 2,
+      "files": 2
+    },
+    {
+      "name": "btop",
+      "here": "extra",
+      "in": [],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "ghostty",
+      "here": "desktop",
+      "in": [
+        "desktop"
+      ],
+      "state": "linked",
+      "linked": 2,
+      "files": 2
+    },
+    {
+      "name": "git",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "nvim",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 3,
+      "files": 3
+    },
+    {
+      "name": "ssh",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "starship",
+      "here": "desktop",
+      "in": [
+        "desktop"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "starship-lite",
+      "here": "",
+      "in": [
+        "server"
+      ],
+      "state": "conflict",
+      "linked": 0,
+      "files": 1
+    },
+    {
+      "name": "tmux",
+      "here": "",
+      "in": [
+        "server"
+      ],
+      "state": "missing",
+      "linked": 0,
+      "files": 1
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "command": "log",
+  "exit": 0,
+  "warnings": [],
+  "entries": [
+    {
+      "id": "3f9a1c22",
+      "time": "2026-12-25T10:04:00Z",
+      "from": "tui",
+      "do": "links",
+      "title": "Stow nvim",
+      "summary": "2 links, 1 backup",
+      "repo": "<world>/homes/workbench/dotfiles",
+      "partial": false,
+      "before": {
+        "profile": "",
+        "extras": []
+      },
+      "after": {
+        "profile": "workbench",
+        "extras": [
+          "laptop"
+        ]
+      },
+      "steps": [
+        {
+          "kind": "link",
+          "package": "nvim",
+          "rel": ".config/nvim/init.lua",
+          "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/init.lua",
+          "target": "<world>/homes/workbench/.config/nvim/init.lua",
+          "was_link": "",
+          "folder": false,
+          "inside": []
+        },
+        {
+          "kind": "back_up",
+          "package": "vim",
+          "rel": ".vimrc",
+          "source": "<world>/homes/workbench/dotfiles/vim/.vimrc",
+          "target": "<world>/homes/workbench/.vimrc",
+          "was_link": "",
+          "folder": false,
+          "inside": []
+        }
+      ],
+      "package": "",
+      "to": "",
+      "lists": [],
+      "places": [],
+      "files": [],
+      "had": [],
+      "joined": "",
+      "new_package": false,
+      "from_home": false,
+      "deleted": false,
+      "imported": [],
+      "rest": false,
+      "undoes": "",
+      "repo_before": "",
+      "how": "",
+      "found": [],
+      "profile_before": null,
+      "profile_after": null,
+      "saved": [
+        {
+          "path": "<world>/homes/workbench/.vimrc",
+          "copy": "<world>/homes/workbench/.local/state/andre/backup/<time>/vim/.vimrc"
+        }
+      ],
+      "backup": "<world>/homes/workbench/.local/state/andre/backup/<time>",
+      "trash": "",
+      "commit": "",
+      "pulled": 0,
+      "pushed": 0,
+      "undo": {
+        "can": false,
+        "why": "\"Take out of nvim\" came after it: undo that first"
+      }
+    }
+  ],
+  "unreadable": 0
+}

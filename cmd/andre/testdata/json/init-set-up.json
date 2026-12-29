@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "command": "init",
+  "exit": 2,
+  "error": "this machine is already set up with ~/dotfiles: use --force to set it up again",
+  "warnings": []
+}

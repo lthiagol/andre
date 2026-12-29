@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "command": "profile list",
+  "exit": 0,
+  "warnings": [],
+  "profiles": [
+    {
+      "name": "base",
+      "active": false,
+      "includes": [],
+      "packages": [
+        "bash",
+        "git",
+        "ssh",
+        "nvim"
+      ]
+    },
+    {
+      "name": "desktop",
+      "active": false,
+      "includes": [
+        "base"
+      ],
+      "packages": [
+        "starship",
+        "ghostty"
+      ]
+    },
+    {
+      "name": "workbench",
+      "active": true,
+      "includes": [
+        "desktop"
+      ],
+      "packages": [
+        "aerospace"
+      ]
+    },
+    {
+      "name": "notebook",
+      "active": false,
+      "includes": [
+        "desktop"
+      ],
+      "packages": []
+    },
+    {
+      "name": "server",
+      "active": false,
+      "includes": [
+        "base"
+      ],
+      "packages": [
+        "starship-lite",
+        "tmux"
+      ]
+    }
+  ]
+}

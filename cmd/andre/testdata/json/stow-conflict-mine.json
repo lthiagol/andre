@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "command": "stow",
+  "exit": 0,
+  "warnings": [],
+  "title": "Stow workbench",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": true,
+  "steps": [
+    {
+      "kind": "link",
+      "path": "<world>/homes/workbench/.config/nvim/lua/plugins/lsp.lua",
+      "package": "nvim",
+      "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/lua/plugins/lsp.lua",
+      "was": "missing",
+      "not_linked": []
+    },
+    {
+      "kind": "back_up",
+      "path": "<world>/homes/workbench/.gitconfig",
+      "package": "git",
+      "source": "<world>/homes/workbench/dotfiles/git/.gitconfig",
+      "was": "a real file",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [
+    {
+      "path": "<world>/homes/workbench/.config/ghostty/config",
+      "at": "<world>/homes/workbench/.config/ghostty/config",
+      "package": "ghostty",
+      "why": "a different file",
+      "secret": "",
+      "allowed": [
+        "repo",
+        "mine",
+        "skip"
+      ],
+      "answer": "mine"
+    }
+  ],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [],
+  "backup": "<world>/homes/workbench/.local/state/andre/backup/<time>",
+  "earlier_backup": "",
+  "done": 3,
+  "skipped": 0,
+  "kept": []
+}

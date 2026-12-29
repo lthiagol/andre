@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "command": "profile delete",
+  "exit": 2,
+  "error": "profile workbench is active on this machine: use another profile or unstow it first",
+  "warnings": [],
+  "title": "",
+  "plan": "",
+  "ready": false,
+  "applied": false,
+  "steps": [],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

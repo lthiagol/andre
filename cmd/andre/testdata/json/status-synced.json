@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "command": "status",
+  "exit": 0,
+  "warnings": [],
+  "set_up": true,
+  "in_sync": true,
+  "profile": "workbench",
+  "extras": [
+    "btop"
+  ],
+  "config": "<world>/homes/workbench/.config/andre/config.yml",
+  "repo": "<world>/homes/workbench/dotfiles",
+  "packages_dir": "<world>/homes/workbench/dotfiles",
+  "packages": [
+    {
+      "name": "aerospace",
+      "here": "workbench",
+      "in": [
+        "workbench"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "bash",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 2,
+      "files": 2
+    },
+    {
+      "name": "btop",
+      "here": "extra",
+      "in": [],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "ghostty",
+      "here": "desktop",
+      "in": [
+        "desktop"
+      ],
+      "state": "linked",
+      "linked": 2,
+      "files": 2
+    },
+    {
+      "name": "git",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "nvim",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 3,
+      "files": 3
+    },
+    {
+      "name": "ssh",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "starship",
+      "here": "desktop",
+      "in": [
+        "desktop"
+      ],
+      "state": "linked",
+      "linked": 1,
+      "files": 1
+    },
+    {
+      "name": "starship-lite",
+      "here": "",
+      "in": [
+        "server"
+      ],
+      "state": "conflict",
+      "linked": 0,
+      "files": 1
+    },
+    {
+      "name": "tmux",
+      "here": "",
+      "in": [
+        "server"
+      ],
+      "state": "missing",
+      "linked": 0,
+      "files": 1
+    }
+  ],
+  "profiles": [
+    {
+      "name": "base",
+      "active": false,
+      "packages": [
+        "bash",
+        "git",
+        "ssh",
+        "nvim"
+      ]
+    },
+    {
+      "name": "desktop",
+      "active": false,
+      "packages": [
+        "starship",
+        "ghostty",
+        "bash",
+        "git",
+        "ssh",
+        "nvim"
+      ]
+    },
+    {
+      "name": "workbench",
+      "active": true,
+      "packages": [
+        "aerospace",
+        "starship",
+        "ghostty",
+        "bash",
+        "git",
+        "ssh",
+        "nvim"
+      ]
+    },
+    {
+      "name": "notebook",
+      "active": false,
+      "packages": [
+        "starship",
+        "ghostty",
+        "bash",
+        "git",
+        "ssh",
+        "nvim"
+      ]
+    },
+    {
+      "name": "server",
+      "active": false,
+      "packages": [
+        "starship-lite",
+        "tmux",
+        "bash",
+        "git",
+        "ssh",
+        "nvim"
+      ]
+    }
+  ],
+  "problems": [],
+  "git": {
+    "repo": true,
+    "branch": "main",
+    "upstream": "origin/main",
+    "ahead": 0,
+    "behind": 0,
+    "busy": "",
+    "changes": 0
+  }
+}

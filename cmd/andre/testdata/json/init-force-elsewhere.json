@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "command": "init",
+  "exit": 0,
+  "warnings": [],
+  "how": "created",
+  "repo": "<world>/homes/workbench/other-dotfiles",
+  "config": "<world>/homes/workbench/.config/andre/config.yml",
+  "profile": "base",
+  "packages": 0,
+  "profiles": [
+    "base"
+  ],
+  "added": [
+    ".gitignore",
+    "andre.yml"
+  ],
+  "uncovered": [],
+  "forgot": [
+    "profile workbench",
+    "extra btop"
+  ],
+  "linked": [],
+  "leftover": [],
+  "clashing": []
+}

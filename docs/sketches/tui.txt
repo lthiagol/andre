@@ -1,0 +1,245 @@
+andre: TUI sketches. Edit freely; notes after >>. Buttons are solid blocks in the real thing, shown here as [ Word ].
+Marks: ✓ linked   ○ not linked   ◐ partly linked   ✗ conflict   ■ marked   ▸ selected
+
+=== A1: Machine, what you see when it opens
+  ◆ A.N.D.R.E. v2.0.0                                                                    workbench · 1 to fix 
+  ▌Machine▐    Packages     Profiles     Files 
+╭─ THIS MACHINE ──────────────────────────────────────╮╭─ REPO ──────────────────────────────────────────────╮
+│ workbench                                           ││ ~/dotfiles                                          │
+│ profile   workbench  (desktop, base)                ││ main   ahead 1   behind 0                           │
+│ extras    btop                                      ││                                                     │
+│                                                     ││ changed   nvim/.config/nvim/init.lua                │
+│ ━━━━━━━━━━━━━━━━━━━━━━━╌╌  7 of 8 packages linked   ││           git/.gitconfig                            │
+│                                                     ││                                                     │
+│ [ Stow all ]  [ Change profile ]                    ││ [ Sync ]                                            │
+│                                                     ││                                                     │
+╰─────────────────────────────────────────────────────╯╰─────────────────────────────────────────────────────╯
+╭─ NEEDS YOU 1 ──────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ▸ ✗ ghostty     conflict   ~/.config/ghostty/config is a real file, and differs                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ PACKAGES HERE 8 ───────────────────────────────────╮╭─ SELECTED ──────────────────────────────────────────╮
+│ ✓ aerospace   workbench                             ││ ghostty · conflict                                  │
+│ ✓ bash        base                                  ││ repo   12 lines, changed 3 days ago                 │
+│ ✓ btop        extra                                 ││ here   15 lines, changed today                      │
+│ ✗ ghostty     desktop                               ││                                                     │
+│ ✓ git         base                                  ││ [ Resolve ]  [ Open package ]                       │
+│ ✓ nvim        base                                  ││                                                     │
+│ ✓ ssh         base                                  ││                                                     │
+│ ✓ starship    desktop                               ││                                                     │
+╰─────────────────────────────────────────────────────╯╰─────────────────────────────────────────────────────╯
+        ←→ tab   ↑↓ move   enter resolve   s stow all   p profile   y sync   t theme   ? help   q quit
+>> notes:
+
+=== A1b: Machine, a program replaced andre's link. enter reviews it with keep mine chosen; r takes the repo's
+╭─ NEEDS YOU 1 ──────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ▸ ✗ btop     changed    ~/.config/btop/btop.conf: a program replaced the link with its own file        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ SELECTED ──────────────────────────────────────────╮
+│ ✗ btop · changed                                    │
+│ ~/.config/btop/btop.conf: a program replaced the     │
+│ link with its own file                              │
+│ repo      1 line, 21 bytes, changed just now        │
+│ here      1 line, 10 bytes, changed just now        │
+│ Keep takes your version into the repo; the review   │
+│ shows both, and there you can choose the repo's.    │
+│                                                     │
+│ [ Keep ]                                            │
+╰─────────────────────────────────────────────────────╯
+        ↑↓ move   enter keep   tab panel   s stow all   p profile   y sync   h history   ? help   q quit
+>> notes: Keep is the button for a file that was replaced, as Resolve is for a conflict. Nothing here changes the repo until the review is applied.
+
+=== A2: Packages
+  ◆ A.N.D.R.E. v2.0.0                                                                    workbench · 1 to fix 
+   Machine    ▌Packages▐    Profiles     Files 
+╭─ PACKAGES 10 ────────────────────────╮╭─ nvim ─────────────────────────────────────────────────────────────╮
+│   ✓ aerospace                        ││ ✓ linked · 4 of 4 files                                            │
+│   ✓ bash                             ││                                                                    │
+│   ✓ btop              extra          ││ profiles   base  →  desktop, workbench, notebook, server           │
+│   ✗ ghostty                          ││ folder     ~/dotfiles/nvim                                         │
+│   ✓ git                              ││                                                                    │
+│ ▸ ✓ nvim                             ││ FILES                                                              │
+│   ✓ ssh                              ││ ✓ ~/.config/nvim/init.lua                      changed in git      │
+│   ✓ starship                         ││ ✓ ~/.config/nvim/lazy-lock.json                                    │
+│   ○ starship-lite                    ││ ✓ ~/.config/nvim/lua/config/options.lua                            │
+│   ○ tmux                             ││ ✓ ~/.config/nvim/lua/plugins/lsp.lua                               │
+│                                      ││                                                                    │
+│                                      ││                                                                    │
+│                                      ││                                                                    │
+│                                      ││                                                                    │
+│                                      ││                                                                    │
+│                                      ││                                                                    │
+│                                      ││                                                                    │
+│                                      ││ [ Unstow ]  [ Add files ]  [ Profiles ]  [ Rename ]  [ Delete ]    │
+│                                      ││                                                                    │
+╰──────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────╯
+         ↑↓ move   space mark   s stow   u unstow   n new   i add files   / filter   ? help   q quit
+>> notes:
+
+=== A3: Profiles. Marking a package edits the profile; nothing links until you stow it
+  ◆ A.N.D.R.E. v2.0.0                                                                    workbench · 1 to fix 
+   Machine     Packages    ▌Profiles▐    Files 
+╭─ PROFILES 5 ─────────────────────────╮╭─ workbench · unsaved ──────────────────────────────────────────────╮
+│   base                  4            ││ active on this machine                                             │
+│   desktop               6            ││                                                                    │
+│   notebook              6            ││ INCLUDES                                                           │
+│ ▸ workbench   active    7            ││ ■ desktop    □ notebook    □ server                                │
+│   server                6            ││                                                                    │
+│                                      ││ PACKAGES 7                                                         │
+│                                      ││ ▸ ■ aerospace                                                      │
+│                                      ││   ▪ bash             from base                                     │
+│                                      ││   □ btop                                                           │
+│                                      ││   ▪ ghostty          from desktop                                  │
+│                                      ││   ▪ git              from base                                     │
+│                                      ││   ▪ nvim             from base                                     │
+│                                      ││   ▪ ssh              from base                                     │
+│                                      ││   ▪ starship         from desktop                                  │
+│                                      ││   □ starship-lite    clashes with starship: same file              │
+│                                      ││   □ tmux                                                           │
+│                                      ││                                                                    │
+│                                      ││                                                                    │
+│                                      ││ [ Save ]  [ Stow profile ]  [ Unstow profile ]  [ Delete ]         │
+╰──────────────────────────────────────╯╰────────────────────────────────────────────────────────────────────╯
+            ↑↓ move   tab pane   space mark   w save   s stow   u unstow   n new   ? help   q quit
+>> notes:
+
+=== A4: Files. The source on the left (home, an old repo, a folder), a package on the right, preview below
+  ◆ A.N.D.R.E. v2.0.0                                                                    workbench · 1 to fix 
+   Machine     Packages     Profiles    ▌Files▐
+╭─ FROM  home ▾  ~/.config ───────────────────────────╮╭─ TO  starship ▾ ────────────────────────────────────╮
+│   ..                                                ││   .config/                                          │
+│   ▾ ghostty/                                        ││     (empty)                                         │
+│       config                 ✗ ghostty              ││                                                     │
+│   ▸ lazygit/                                        ││ + .config/starship.toml      will be copied here    │
+│   ▾ nvim/                                           ││                                                     │
+│       init.lua               ✓ nvim                 ││                                                     │
+│       lazy-lock.json         ✓ nvim                 ││                                                     │
+│   ▸ zed/                                            ││                                                     │
+│ ▸ ■ starship.toml            in no package          ││                                                     │
+│                                                     ││                                                     │
+│                                                     ││                                                     │
+╰─────────────────────────────────────────────────────╯╰─────────────────────────────────────────────────────╯
+╭─ PREVIEW  ~/.config/starship.toml · 5.8 KB ────────────────────────────────────────────────────────────────╮
+│ format = """                                                                                               │
+│ $directory$git_branch$git_status                                                                           │
+│ $character"""                                                                                              │
+│                                                                                                            │
+│ [character]                                                                                                │
+│ success_symbol = "[❯](green)"                                                                              │
+│                                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  1 marked   [ Import ]  [ New package from these ]  ■ link back after copying
+  ↑↓ move   →← open/close   space mark   i import   n new package   d diff   e edit   . show all   / filter
+>> notes:
+
+=== A5: Review. Every change passes here, for one file or a whole profile
+  ◆ A.N.D.R.E. v2.0.0                                                                    workbench · 1 to fix 
+   Machine     Packages    ▌Profiles▐    Files 
+╭─ SWITCH workbench → server ────────────────────────────────────────────────────────────────────────────────╮
+│ 3 links to remove   1 to replace   1 conflict to answer                                                    │
+│                                                                                                            │
+│ CONFLICT                                                                                                   │
+│ ▸ ✗ ~/.tmux.conf               tmux    a real file is there   [ Keep repo ]  [ Keep mine ]  [ Skip ]       │
+│                                                                                                            │
+│ REPLACE                                                                                                    │
+│   ~ ~/.config/starship.toml    starship → starship-lite                                                    │
+│                                                                                                            │
+│ REMOVE                                                                                                     │
+│   - ~/.aerospace.toml          aerospace                                                                   │
+│   - ~/.config/ghostty/theme    ghostty                                                                     │
+│   - ~/.config/ghostty/keys     ghostty                                                                     │
+│                                                                                                            │
+│ STAYS                                                                                                      │
+│   bash, git, nvim, ssh, and btop as an extra                                                               │
+│   ~/.config/ghostty/config is a real file, so it is left alone                                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ DIFF  ~/.tmux.conf ───────────────────────────────────────────────────────────────────────────────────────╮
+│ here   set -g mouse off                                                                                    │
+│ repo   set -g mouse on                                                                                     │
+│                                                                                                            │
+│                                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  [ Apply ] waits for 1 answer   [ Cancel ]
+                   ↑↓ move   r keep repo   m keep mine   x skip   enter apply   esc cancel
+>> notes:
+
+=== A7: first run
+  ◆ A.N.D.R.E. v2.0.0                                                                                         
+╭─ WELCOME TO A.N.D.R.E. ────────────────────────────────────────────────────────────────────────────────────╮
+│ No dotfiles repo on this machine yet.                                                                      │
+│                                                                                                            │
+│ ▸ New repo     start clean and bring your files in                                                         │
+│   Clone        use the repo you already have on another machine                                            │
+│   Open         use a stow-style folder on this disk                                                        │
+│                                                                                                            │
+│ folder    ~/dotfiles                                                                                       │
+│ remote    optional, a git URL                                                                              │
+│                                                                                                            │
+│ [ Create ]                                                                                                 │
+│                                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                                 ↑↓ move   tab field   enter create   q quit
+>> notes:
+
+=== A8: Sync
+  ◆ A.N.D.R.E. v2.0.0                                                                    workbench · 1 to fix 
+  ▌Machine▐    Packages     Profiles     Files 
+╭─ SYNC  ~/dotfiles ─────────────────────────────────────────────────────────────────────────────────────────╮
+│ main   2 files to commit   1 commit to push   0 to pull                                                    │
+│                                                                                                            │
+│ ■ nvim/.config/nvim/init.lua       +12 -3                                                                  │
+│ ■ git/.gitconfig                   +1                                                                      │
+│                                                                                                            │
+│ message   nvim, git: update from workbench                                                                 │
+│                                                                                                            │
+│ commit  →  pull  →  push  →  check links                                                                   │
+│                                                                                                            │
+│ [ Sync ]  [ Diff ]  [ Cancel ]                                                                             │
+│                                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                         ↑↓ move   d diff   e message   enter sync   esc cancel
+>> notes:
+
+=== A9: History, what andre changed on this machine. h on Machine
+╭─ HISTORY 6 ────────────────────────────────────────╮╭─ Stow workbench ──────────────────────────────────────╮
+│ TODAY                                              ││ 08:30 today, by a command                             │
+│ ▸ 08:30  Sync              command  1 commit sent  ││ 3 links, 2 backups                                    │
+│   08:12  Stow workbench    tui      3 links        ││ enter: undo                                           │
+│ YESTERDAY                                          ││ LINKS                                                 │
+│   19:02  Rename a to b     tui      a to b         ││ link              ~/.config/nvim/lua/plugins/lsp.lua  │
+│                                                    ││ back up and link  ~/.gitconfig                        │
+│                                                    ││                                                       │
+│                                                    ││ BACKUP                                                │
+│                                                    ││ ~/.gitconfig                                          │
+│                                                    ││   in ~/.local/state/andre/backup/2026-12-25T08-30-44  │
+╰────────────────────────────────────────────────────╯╰───────────────────────────────────────────────────────╯
+        ↑↓ move   enter undo   tab details   esc back   ? help   q quit
+>> notes:
+
+=== A6: under 80 columns: one column, enter opens the detail, esc goes back
+  ◆ A.N.D.R.E. v2.0.0                1 to fix 
+ ▌Machine▐  Packages  Profiles  Files
+╭─ workbench ────────────────────────────────╮
+│ ━━━━━━━━━━━━━╌╌  7 of 8 linked             │
+│ extras  btop                               │
+╰────────────────────────────────────────────╯
+╭─ NEEDS YOU 1 ──────────────────────────────╮
+│ ▸ ✗ ghostty   real file, differs           │
+│                                            │
+│                                            │
+╰────────────────────────────────────────────╯
+╭─ PACKAGES HERE 8 ──────────────────────────╮
+│ ✓ aerospace                                │
+│ ✓ bash                                     │
+│ ✓ btop      extra                          │
+│ ✗ ghostty                                  │
+│ ✓ git                                      │
+│ ✓ nvim                                     │
+│ ✓ ssh                                      │
+│ ✓ starship                                 │
+╰────────────────────────────────────────────╯
+  [ Stow all ]   [ Change profile ]
+>> notes:

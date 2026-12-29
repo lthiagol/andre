@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "command": "import",
+  "exit": 0,
+  "warnings": [],
+  "title": "Import into readline",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "back_up",
+      "path": "<world>/homes/workbench/.inputrc",
+      "package": "readline",
+      "source": "<world>/homes/workbench/dotfiles/readline/.inputrc",
+      "was": "a real file",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [
+    "readline goes into profile workbench, for every machine that has it"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": [],
+  "package": "readline",
+  "new_package": true,
+  "use": "profile",
+  "profile": "workbench",
+  "here": "",
+  "links": true,
+  "copy_only": "",
+  "files": [
+    {
+      "path": "<world>/homes/workbench/.inputrc",
+      "rel": ".inputrc",
+      "verdict": "copy",
+      "why": "",
+      "secret": "",
+      "size": 30
+    }
+  ]
+}

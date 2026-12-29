@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "command": "package show",
+  "exit": 0,
+  "warnings": [],
+  "packages": [
+    {
+      "name": "nvim",
+      "here": "base",
+      "in": [
+        "base"
+      ],
+      "state": "linked",
+      "linked": 3,
+      "files": 3,
+      "file_states": [
+        {
+          "path": "<world>/homes/workbench/.config/nvim/init.lua",
+          "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/init.lua",
+          "state": "linked"
+        },
+        {
+          "path": "<world>/homes/workbench/.config/nvim/lua/config/options.lua",
+          "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/lua/config/options.lua",
+          "state": "linked"
+        },
+        {
+          "path": "<world>/homes/workbench/.config/nvim/lua/plugins/lsp.lua",
+          "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/lua/plugins/lsp.lua",
+          "state": "linked"
+        }
+      ]
+    }
+  ]
+}

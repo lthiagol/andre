@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "command": "package new",
+  "exit": 0,
+  "warnings": [],
+  "title": "New package tools",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [
+    "a new folder tools in the packages"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

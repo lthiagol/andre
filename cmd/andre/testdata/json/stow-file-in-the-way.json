@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "command": "stow",
+  "exit": 1,
+  "error": "resolve the conflicts in the TUI (andre), or answer them all with --conflicts=skip\nNothing was changed.",
+  "warnings": [],
+  "title": "Stow nvim",
+  "plan": "<plan>",
+  "ready": false,
+  "applied": false,
+  "steps": [],
+  "conflicts": [
+    {
+      "path": "<world>/homes/workbench/.config/nvim/init.lua",
+      "at": "<world>/homes/workbench/.config/nvim",
+      "package": "nvim",
+      "why": "a file where a folder is needed",
+      "secret": "",
+      "allowed": [
+        "skip"
+      ],
+      "answer": ""
+    },
+    {
+      "path": "<world>/homes/workbench/.config/nvim/lua/config/options.lua",
+      "at": "<world>/homes/workbench/.config/nvim",
+      "package": "nvim",
+      "why": "a file where a folder is needed",
+      "secret": "",
+      "allowed": [
+        "skip"
+      ],
+      "answer": ""
+    },
+    {
+      "path": "<world>/homes/workbench/.config/nvim/lua/plugins/lsp.lua",
+      "at": "<world>/homes/workbench/.config/nvim",
+      "package": "nvim",
+      "why": "a file where a folder is needed",
+      "secret": "",
+      "allowed": [
+        "skip"
+      ],
+      "answer": ""
+    }
+  ],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

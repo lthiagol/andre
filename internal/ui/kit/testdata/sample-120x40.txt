@@ -1,0 +1,40 @@
+ ◆ A.N.D.R.E. v2.0.0                                                                               workbench · 1 to fix 
+   ◈ Machine    ▦ Packages    ◉ Profiles    ≡ Files                                                                     
+╭─ PACKAGES 30 ───────────────────────── 4/30 ─╮╭─ package-03 ─────────────────────────────────────────────────────────╮
+│   ✓ package-00                         base  ││ Seven of the eight packages of this machine are linked. The last one │
+│   ✓ package-01                         base  ││ has a real file where its link should be.                            │
+│   ✓ package-02                         base  ││                                                                      │
+│ ▸ ✓ package-03                         base  ││ ━━━━━━━━━━━━━━━━━╌╌╌  7 of 8 linked                                  │
+│   ✓ package-04                         base  ││                                                                      │
+│   ✓ package-05                         base  ││   ↓ Stow all      ◉ Change profile      × Delete      ✎ Rename       │
+│   ✓ package-06                         base  ││   ↧ Save                                                             │
+│   ✓ package-07                         base  ││                                                                      │
+│   ✓ package-08                         base  ││                                                                      │
+│   ✓ package-09                         base  ││                                                                      │
+│   ✓ package-10                         base  ││                                                                      │
+│   ✓ package-11                         base  ││                                                                      │
+│   ✓ package-12                         base  ││                                                                      │
+│   ✓ package-13                         base  ││                                                                      │
+│   ✓ package-14                         base  ││                                                                      │
+│   ✓ package-15                         base  ││                                                                      │
+│   ✓ package-16                         base  ││                                                                      │
+│   ✓ package-17                         base  ││                                                                      │
+│   ✓ package-18                         base  ││                                                                      │
+│   ✓ package-19                         base  ││                                                                      │
+│   ✓ package-20                         base  │╰──────────────────────────────────────────────────────────────────────╯
+│   ✓ package-21                         base  │╭─ REPO ───────────────────────────────────────────────────────────────╮
+│   ✓ package-22                         base  ││ ~/dotfiles                                                           │
+│   ✓ package-23                         base  ││ main   ahead 1   behind 0                                            │
+│   ✓ package-24                         base  ││                                                                      │
+│   ✓ package-25                         base  ││                                                                      │
+│   ✓ package-26                         base  ││                                                                      │
+│   ✓ package-27                         base  ││                                                                      │
+│   ✓ package-28                         base  ││                                                                      │
+│   ✓ package-29                         base  ││                                                                      │
+│                                              ││                                                                      │
+│                                              ││                                                                      │
+│                                              ││                                                                      │
+│                                              ││                                                                      │
+│                                              ││                                                                      │
+╰──────────────────────────────────────────────╯╰──────────────────────────────────────────────────────────────────────╯
+                     ↑↓ move   space mark   s stow   u unstow   n new   / filter   ? help   q quit                      

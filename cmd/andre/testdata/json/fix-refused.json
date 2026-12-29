@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "command": "fix",
+  "exit": 2,
+  "error": "nothing of bash was stopped",
+  "warnings": []
+}

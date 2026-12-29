@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "command": "profile show",
+  "exit": 0,
+  "warnings": [],
+  "profiles": [
+    {
+      "name": "workbench",
+      "active": true,
+      "includes": [
+        "desktop"
+      ],
+      "packages": [
+        "aerospace"
+      ],
+      "leads_to": [
+        {
+          "package": "aerospace",
+          "from": "workbench",
+          "missing": false
+        },
+        {
+          "package": "starship",
+          "from": "desktop",
+          "missing": false
+        },
+        {
+          "package": "ghostty",
+          "from": "desktop",
+          "missing": false
+        },
+        {
+          "package": "bash",
+          "from": "base",
+          "missing": false
+        },
+        {
+          "package": "git",
+          "from": "base",
+          "missing": false
+        },
+        {
+          "package": "ssh",
+          "from": "base",
+          "missing": false
+        },
+        {
+          "package": "nvim",
+          "from": "base",
+          "missing": false
+        }
+      ]
+    }
+  ]
+}

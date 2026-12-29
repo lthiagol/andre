@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "command": "package rename",
+  "exit": 0,
+  "warnings": [],
+  "title": "Rename nvim to editor",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "replace",
+      "path": "<world>/homes/workbench/.config/nvim/init.lua",
+      "package": "editor",
+      "source": "<world>/homes/workbench/dotfiles/editor/.config/nvim/init.lua",
+      "was": "a link to nvim/.config/nvim/init.lua",
+      "not_linked": []
+    },
+    {
+      "kind": "replace",
+      "path": "<world>/homes/workbench/.config/nvim/lua/config/options.lua",
+      "package": "editor",
+      "source": "<world>/homes/workbench/dotfiles/editor/.config/nvim/lua/config/options.lua",
+      "was": "a link to nvim/.config/nvim/lua/config/options.lua",
+      "not_linked": []
+    },
+    {
+      "kind": "replace",
+      "path": "<world>/homes/workbench/.config/nvim/lua/plugins/lsp.lua",
+      "package": "editor",
+      "source": "<world>/homes/workbench/dotfiles/editor/.config/nvim/lua/plugins/lsp.lua",
+      "was": "a link to nvim/.config/nvim/lua/plugins/lsp.lua",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [
+    "the folder nvim becomes editor",
+    "andre.yml: nvim becomes editor in base"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

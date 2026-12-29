@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "command": "unstow",
+  "exit": 0,
+  "warnings": [],
+  "title": "Unstow nvim",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "copy_out",
+      "path": "<world>/homes/workbench/.config/nvim/init.lua",
+      "package": "nvim",
+      "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/init.lua",
+      "was": "a link to nvim/.config/nvim/init.lua",
+      "not_linked": []
+    },
+    {
+      "kind": "copy_out",
+      "path": "<world>/homes/workbench/.config/nvim/lua/config/options.lua",
+      "package": "nvim",
+      "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/lua/config/options.lua",
+      "was": "a link to nvim/.config/nvim/lua/config/options.lua",
+      "not_linked": []
+    },
+    {
+      "kind": "copy_out",
+      "path": "<world>/homes/workbench/.config/nvim/lua/plugins/lsp.lua",
+      "package": "nvim",
+      "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/lua/plugins/lsp.lua",
+      "was": "a link to nvim/.config/nvim/lua/plugins/lsp.lua",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [],
+  "left": [],
+  "notes": [
+    "nvim stays in profile base: this machine will be out of sync"
+  ],
+  "saves": [],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

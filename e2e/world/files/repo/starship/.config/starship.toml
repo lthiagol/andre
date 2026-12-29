@@ -1,0 +1,6 @@
+format = """
+$directory$git_branch$git_status$nodejs$golang
+$character"""
+
+[character]
+success_symbol = "[❯](green)"

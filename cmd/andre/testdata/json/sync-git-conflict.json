@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "command": "sync",
+  "exit": 2,
+  "error": "Nothing was pushed: these files were changed here and on the remote.\n  tmux/.tmux.conf\n\nYour commit <hash> is safe here.\nYour files are as they were.\n\nTo resolve it, in a terminal:\n  cd ~/dotfiles\n  git pull --rebase origin main\n  (edit the files: keep what you want between <<<<<<< and >>>>>>>)\n  git add tmux/.tmux.conf\n  git rebase --continue\n\nThen sync again.",
+  "warnings": [],
+  "repo": "<world>/homes/workbench/dotfiles",
+  "branch": "main",
+  "message": "more history",
+  "files": [
+    {
+      "path": "tmux/.tmux.conf",
+      "code": "M",
+      "package": "tmux",
+      "added": 1,
+      "deleted": 1,
+      "binary": false,
+      "secret": "",
+      "pointer": false,
+      "left_out": false
+    }
+  ],
+  "earlier_secrets": [],
+  "push": [],
+  "pull": [],
+  "no_remote": false,
+  "plan": "<plan>",
+  "synced": false,
+  "committed": "<hash>",
+  "committed_files": 1,
+  "pulled": 0,
+  "pushed": 0,
+  "changed_links": false,
+  "submodules": [],
+  "links_error": "",
+  "backup": "",
+  "earlier_backup": "",
+  "kept": [],
+  "resolve": [
+    "cd ~/dotfiles",
+    "git pull --rebase origin main",
+    "git add tmux/.tmux.conf",
+    "git rebase --continue"
+  ],
+  "links_known": false,
+  "in_sync": false
+}

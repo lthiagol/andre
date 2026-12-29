@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "command": "package delete",
+  "exit": 0,
+  "warnings": [],
+  "title": "Delete btop",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "remove",
+      "path": "<world>/homes/workbench/.config/btop/btop.conf",
+      "package": "btop",
+      "source": "<world>/homes/workbench/dotfiles/btop/.config/btop/btop.conf",
+      "was": "a link to btop/.config/btop/btop.conf",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [],
+  "left": [],
+  "notes": [
+    "btop is no longer an extra"
+  ],
+  "saves": [
+    "btop is no longer an extra"
+  ],
+  "repo": [
+    "the folder btop moves to the trash, in ~/.local/state/andre/trash"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

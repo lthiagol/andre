@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "command": "profile edit",
+  "exit": 0,
+  "warnings": [],
+  "title": "Save profile server",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [],
+  "conflicts": [],
+  "left": [],
+  "notes": [],
+  "saves": [],
+  "repo": [
+    "andre.yml: profile server also has bash",
+    "andre.yml: profile server no longer has tmux"
+  ],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}

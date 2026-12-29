@@ -1,0 +1,9 @@
+# The profiles of this repo; every folder here is a package.
+packages: .
+ignore: [.DS_Store, __pycache__]
+profiles:
+  base:      { packages: [bash, git, ssh, nvim] }
+  desktop:   { includes: [base], packages: [starship, ghostty] }
+  workbench: { includes: [desktop], packages: [aerospace] }
+  notebook:  { includes: [desktop] }
+  server:    { includes: [base], packages: [starship-lite, tmux] }

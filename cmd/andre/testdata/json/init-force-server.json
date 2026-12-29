@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "command": "init",
+  "exit": 0,
+  "warnings": [],
+  "how": "opened",
+  "repo": "<world>/homes/workbench/dotfiles",
+  "config": "<world>/homes/workbench/.config/andre/config.yml",
+  "profile": "server",
+  "packages": 10,
+  "profiles": [
+    "base",
+    "desktop",
+    "workbench",
+    "notebook",
+    "server"
+  ],
+  "added": [],
+  "uncovered": [],
+  "forgot": [],
+  "linked": [
+    "aerospace",
+    "bash",
+    "btop",
+    "ghostty",
+    "git",
+    "nvim",
+    "ssh",
+    "starship"
+  ],
+  "leftover": [
+    "aerospace",
+    "ghostty"
+  ],
+  "clashing": [
+    "starship"
+  ]
+}

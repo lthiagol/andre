@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "command": "use",
+  "exit": 0,
+  "warnings": [],
+  "title": "Use server",
+  "plan": "<plan>",
+  "ready": true,
+  "applied": false,
+  "steps": [
+    {
+      "kind": "remove",
+      "path": "<world>/homes/workbench/.aerospace.toml",
+      "package": "aerospace",
+      "source": "<world>/homes/workbench/dotfiles/aerospace/.aerospace.toml",
+      "was": "a link to aerospace/.aerospace.toml",
+      "not_linked": []
+    },
+    {
+      "kind": "remove",
+      "path": "<world>/homes/workbench/.config/ghostty/themes/night",
+      "package": "ghostty",
+      "source": "<world>/homes/workbench/dotfiles/ghostty/.config/ghostty/themes/night",
+      "was": "a link to ghostty/.config/ghostty/themes/night",
+      "not_linked": []
+    },
+    {
+      "kind": "link",
+      "path": "<world>/homes/workbench/.config/nvim/lua/plugins/lsp.lua",
+      "package": "nvim",
+      "source": "<world>/homes/workbench/dotfiles/nvim/.config/nvim/lua/plugins/lsp.lua",
+      "was": "missing",
+      "not_linked": []
+    },
+    {
+      "kind": "replace",
+      "path": "<world>/homes/workbench/.config/starship.toml",
+      "package": "starship-lite",
+      "source": "<world>/homes/workbench/dotfiles/starship-lite/.config/starship.toml",
+      "was": "a link to starship/.config/starship.toml",
+      "not_linked": []
+    },
+    {
+      "kind": "back_up",
+      "path": "<world>/homes/workbench/.gitconfig",
+      "package": "git",
+      "source": "<world>/homes/workbench/dotfiles/git/.gitconfig",
+      "was": "a real file",
+      "not_linked": []
+    },
+    {
+      "kind": "link",
+      "path": "<world>/homes/workbench/.tmux.conf",
+      "package": "tmux",
+      "source": "<world>/homes/workbench/dotfiles/tmux/.tmux.conf",
+      "was": "missing",
+      "not_linked": []
+    }
+  ],
+  "conflicts": [],
+  "left": [
+    {
+      "path": "<world>/homes/workbench/.config/ghostty/config",
+      "package": "ghostty"
+    }
+  ],
+  "notes": [
+    "profile: workbench → server"
+  ],
+  "saves": [
+    "profile: workbench → server"
+  ],
+  "repo": [],
+  "backup": "",
+  "earlier_backup": "",
+  "done": 0,
+  "skipped": 0,
+  "kept": []
+}
